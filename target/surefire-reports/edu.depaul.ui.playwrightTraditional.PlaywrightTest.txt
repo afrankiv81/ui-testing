@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: edu.depaul.ui.playwrightTraditional.PlaywrightTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 144.4 s -- in edu.depaul.ui.playwrightTraditional.PlaywrightTest
